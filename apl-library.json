@@ -1,20 +1,20 @@
 {
-  "name": "docxtpl",
-  "package": "docxtpl",
-  "version": "1.0.0",
-  "title": "مكتبة docxtpl — مكتبة docxtpl للغة APL للغة APL",
-  "description": "مكتبة docxtpl للغة APL. كلمات عربية للغة APL تلف حزمة docxtpl.",
-  "entry": "docxtpl_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "docxtpl"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "docxtpl"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-docxtpl"
+ "name": "docxtpl",
+ "package": "docxtpl",
+ "version": "1.0.0",
+ "title": "مكتبة docxtpl للغة APL",
+ "description": "مكتبة docxtpl للغة APL. كلمات عربية للغة APL تلف حزمة docxtpl.",
+ "entry": "docxtpl_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "docxtpl"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "docxtpl"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-docxtpl"
 }
